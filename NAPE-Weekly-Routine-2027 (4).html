@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>ন্যাপ সাপ্তাহিক রুটিন ২০২৭</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--b:#1d4ed8;--b2:#1e3a8a;--bg:#eef2f7;--ink:#0f172a;--mut:#64748b;--ln:#d3dbe6}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Bengali","Hind Siliguri","Kalpurush","SolaimanLipi","Nirmala UI",system-ui,sans-serif;font-size:15.5px;-webkit-text-size-adjust:100%}
+button,select,input{font:inherit;color:inherit}
+.top{background:linear-gradient(135deg,#1d4ed8,#1e3a8a);color:#fff;padding:10px 14px;display:flex;gap:10px;align-items:center}
+.top b{font-size:18px}.top small{display:block;opacity:.88;font-size:12.5px}
+#cred{background:#fffbeb;border-bottom:1.5px solid #f59e0b;padding:6px 12px;font-size:13px;line-height:1.5;color:#78350f;text-align:center}
+.cph{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2.5px solid #d4a017;vertical-align:middle;margin-right:8px;box-shadow:0 2px 6px #0003;background:#fff}
+#cred,#credf{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px}
+#cred a,#credf a{color:#92400e;font-weight:700}
+#credf{margin:14px 10px 90px;padding:8px;text-align:center;font-size:12.5px;color:#78350f;background:#fffbeb;border:1px dashed #f59e0b;border-radius:10px}
+#iab{background:#fff4e5;border:1.5px solid #f59e0b;border-radius:12px;margin:8px;padding:10px 12px;font-size:14px;line-height:1.6}
+body{padding-bottom:76px}
+nav{display:flex;background:#fff;border-top:1.5px solid var(--ln);position:fixed;left:0;right:0;bottom:0;z-index:50;box-shadow:0 -3px 14px #0f172a1f;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;min-width:0;border:0;background:none;padding:7px 2px 6px;font-weight:700;font-size:12.5px;line-height:1.25;color:var(--mut);border-top:3px solid transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button i{font-style:normal;font-size:20px;line-height:1}
+nav button.on{color:var(--b);border-color:var(--b);background:#eff6ff}
+#homeBtn{bottom:84px!important}#homeLnk{bottom:84px!important}
+@media(min-width:760px){nav{left:50%;right:auto;transform:translateX(-50%);width:min(720px,100%);border-radius:16px 16px 0 0;border:1.5px solid var(--ln);border-bottom:0}nav button{font-size:14px}}
+.pn{display:none;padding:10px;max-width:1200px;margin:0 auto}
+body.t-in #p-in,body.t-cl #p-cl,body.t-te #p-te,body.t-ck #p-ck,body.t-sm #p-sm{display:block}
+.card{background:#fff;border:1px solid var(--ln);border-radius:14px;padding:12px;margin-bottom:10px}
+.card h3{margin:0 0 8px;font-size:16px;color:var(--b2)}
+label.fl{display:block;font-size:13.5px;font-weight:600;color:#334155;margin:8px 0 3px}
+input[type=text],input[type=number],select{width:100%;border:1.5px solid var(--ln);border-radius:10px;padding:8px 10px;background:#fff;font-size:16px}
+input:focus,select:focus{outline:2px solid #93c5fd;border-color:var(--b)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.btn{background:var(--b);color:#fff;border:0;border-radius:10px;padding:9px 14px;font-weight:700;cursor:pointer}
+.btn.ol{background:#fff;color:var(--b2);border:1.5px solid var(--b)}
+.btn.sm{padding:6px 10px;font-size:14px}
+.mut{color:var(--mut);font-size:13px}
+.ok{background:#ecfdf5;border:1.5px solid #10b981;color:#065f46;border-radius:10px;padding:8px 12px;font-weight:700;margin-bottom:8px}
+.bad{background:#fef2f2;border:1.5px solid #ef4444;color:#991b1b;border-radius:10px;padding:8px 12px;font-weight:700;margin-bottom:8px}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;align-items:center}
+.tw{overflow:auto;background:#fff;border:1px solid var(--ln);border-radius:12px;padding:8px;margin-bottom:12px}
+.rt{border-collapse:collapse;width:100%;min-width:640px;font-size:13px}
+.rt th,.rt td{border:1px solid #334155;padding:4px 5px;text-align:center;vertical-align:middle}
+.rt th{background:#e0e7ff;font-weight:700}
+.rt .vt{writing-mode:vertical-rl;background:#f1f5f9;font-weight:700;letter-spacing:.5px}
+.rt td.dy{background:#f1f5f9;font-weight:700;white-space:nowrap}.rt td.vt2{background:#f1f5f9;font-weight:600;font-size:12px;color:#475569;width:54px}.rt td.c{cursor:pointer}.rt td.c:hover{background:#eff6ff}
+.rt td.cf{background:#fee2e2;outline:2px solid #ef4444}
+.rt .tn{display:block;font-size:11px;color:#1d4ed8;font-weight:600}
+.rt .sb{font-weight:600}
+.rt .tm{display:block;font-size:10.5px;font-weight:400;color:#475569}
+h4.rh{margin:8px 0 4px;color:var(--b2)}
+#mod{position:fixed;inset:0;background:#0007;display:none;align-items:center;justify-content:center;z-index:99;padding:16px}#mod.on{display:flex}
+.mb{background:#fff;border-radius:14px;padding:16px;max-width:380px;width:100%}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#0f172a;color:#fff;padding:9px 16px;border-radius:99px;font-size:14px;opacity:0;pointer-events:none;transition:.2s;z-index:120;max-width:90vw;text-align:center}#toast.on{opacity:1}
+table.ck{border-collapse:collapse;width:100%;font-size:13.5px}table.ck th,table.ck td{border:1px solid var(--ln);padding:4px 6px;text-align:left}table.ck th{background:#f1f5f9}
+#printRoot{display:none}
+@media print{#homeLnk,nav{display:none!important}body>*:not(#printRoot){display:none!important}#printRoot{display:block}}
+.wk{font-size:9px!important;line-height:1.15!important}.wk th,.wk td{padding:1px 2px!important;line-height:1.15!important}.wk .tn{display:block;font-size:8.5px!important}.wk .tm{font-size:8px!important}</style>
+</head>
+<body class="t-in">
+<div id="cred"></div>
+<div class="top"><div style="font-size:28px">🗓</div><div><b>ন্যাপ সাপ্তাহিক রুটিন ২০২৭</b><small>জাতীয় প্রাথমিক শিক্ষা একাডেমির (নেপ) ছক অনুযায়ী ক্লাস ও শিক্ষক রুটিন</small></div></div>
+<a id="homeLnk" href="Software-Home-Page.html" style="display:none;position:fixed;left:10px;bottom:12px;z-index:60;background:#1e3a8a;color:#fff;text-decoration:none;padding:8px 14px;border-radius:99px;font-weight:700;box-shadow:0 2px 8px #0005">🏠 হোম পেজ</a><div id="iab" hidden></div>
+<nav><button data-t="in"><i>⚙️</i>ইনপুট</button><button data-t="cl"><i>📅</i>ক্লাস রুটিন</button><button data-t="te"><i>👩‍🏫</i>শিক্ষক রুটিন</button><button data-t="sm"><i>📋</i>সারাংশ</button><button data-t="ck"><i>✅</i>যাচাই</button></nav>
+
+<section id="p-in" class="pn">
+ <div class="card"><h3>🏫 বিদ্যালয়</h3>
+  <label class="fl">বিদ্যালয়ের নাম</label><input type="text" id="iSchool">
+  <div class="g2"><div><label class="fl">শিক্ষাবর্ষ</label><input type="text" id="iYear"></div>
+  <div><label class="fl">শিফট</label><select id="iShift"><option value="single">এক শিফট (সকাল ৯:০০ – বিকাল ৪:০০)</option><option value="double">দুই শিফট (১ম–২য় সকালে, ৩য়–৫ম পরে)</option></select></div></div>
+ </div>
+ <div class="card"><h3>🏷 শ্রেণিভিত্তিক শাখা সংখ্যা (০ থেকে ৩)</h3>
+  <div class="g3" id="iBr"></div>
+  <div class="mut" style="margin-top:6px">শাখা ০ দিলে সেই শ্রেণি রুটিনে আসবে না। প্রতিটি শাখা একই ন্যাপ ছক অনুসরণ করে।</div>
+ </div>
+ <div class="card"><h3>🧸 প্রাক-প্রাথমিক শিক্ষক</h3><div class="mut" style="margin-bottom:6px">প্রাক-প্রাথমিক ক্লাস ৩ পিরিয়ড ধরা হয়। প্রাক শিক্ষক ১, ২ বা ৩ পিরিয়ড নিতে পারেন। বাকি পিরিয়ড অন্য শিক্ষক পাবেন, আর সব হিসাবে ধরা হবে।</div>  <div class="g2"><div><label class="fl">৫+ শ্রেণির প্রাক শিক্ষক কত পিরিয়ড নেবেন</label><select id="iPn5"><option value="1">১ পিরিয়ড (বাকি ২ পিরিয়ড অন্য শিক্ষক)</option><option value="2">২ পিরিয়ড (বাকি ১ পিরিয়ড অন্য শিক্ষক)</option><option value="3">৩ পিরিয়ড (সবটাই তিনি)</option></select></div>
+  <div><label class="fl">৪+ শ্রেণির প্রাক শিক্ষক কত পিরিয়ড নেবেন</label><select id="iPn4"><option value="1">১ পিরিয়ড (বাকি ২ পিরিয়ড অন্য শিক্ষক)</option><option value="2">২ পিরিয়ড (বাকি ১ পিরিয়ড অন্য শিক্ষক)</option><option value="3">৩ পিরিয়ড (সবটাই তিনি)</option></select></div></div>
+  <label class="fl" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="iPreFree" style="width:auto"> প্রাক-প্রাথমিকের শিক্ষক নিজের টানা পিরিয়ডের পর অন্য ক্লাসও নেবেন</label><div id="preHint" class="mut" style="margin-top:8px;color:#1e3a8a;font-weight:600"></div></div>
+  <div class="card"><h3>👩‍🏫 শিক্ষক</h3>
+  <div class="g2"><div><label class="fl">মোট শিক্ষক (প্রধান শিক্ষকসহ)</label><input type="number" id="iTc" min="3" max="20"></div>
+  <div><label class="fl">প্রধান শিক্ষকের ক্লাস (সপ্তাহে)</label><select id="iHm"><option value="0">০ (অব্যাহতি)</option><option value="5">৫টি</option><option value="10">১০টি</option><option value="15">১৫টি</option><option value="20">২০টি</option></select></div></div>
+
+  <div id="iNames" style="margin-top:6px"></div>
+  <button class="btn" id="bGen" style="width:100%;margin-top:10px">⚡ রুটিন তৈরি / নতুন করে বণ্টন</button>
+  <div class="mut" style="margin-top:6px">ক্লাস ও বিষয়ের ছক ন্যাপের ২০২৭ রুটিন থেকে হুবহু নেওয়া। সফটওয়্যার শুধু শিক্ষক বণ্টন করে, যাতে এক শিক্ষক একই সময়ে দুই ক্লাসে না পড়ে।</div>
+ </div>
+</section>
+
+<section id="p-cl" class="pn">
+ <div id="stat"></div>
+ <div class="bar"><select id="cView" style="width:auto;font-weight:700"><option value="cls">📘 শ্রেণিভিত্তিক (প্রতি শ্রেণি আলাদা, সারা সপ্তাহ)</option><option value="week">🗓 পুরো সপ্তাহ একসাথে (এক শিফট ১ পেজ, দুই শিফট ২ পেজ)</option><option value="day">📅 দিনভিত্তিক (প্রতি দিনে সব ক্লাস একসাথে)</option></select><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="cShowT" checked> শিক্ষকের নাম দেখাও</label><span style="flex:1"></span><select class="orientSel" style="width:auto;font-weight:700"><option value="land">↔ আড়াআড়ি (Landscape)</option><option value="port">↕ লম্বালম্বি (Portrait)</option></select><select class="paperSel" style="width:auto;font-weight:700"><option value="a4">📄 A4</option><option value="legal">📄 Legal</option></select><button class="btn" id="bPdf">⬇ PDF</button><button class="btn ol" id="bPrint">🖨 প্রিন্ট</button></div>
+ <div class="mut" style="margin-bottom:6px">যেকোনো ঘরে চাপ দিলে সেই ঘরের শিক্ষক বদলানো যায়।</div>
+ <div id="clsOut"></div>
+</section>
+
+<section id="p-te" class="pn">
+ <div class="bar"><select class="orientSel" style="width:auto;font-weight:700"><option value="land">↔ আড়াআড়ি (Landscape)</option><option value="port">↕ লম্বালম্বি (Portrait)</option></select><select class="paperSel" style="width:auto;font-weight:700"><option value="a4">📄 A4</option><option value="legal">📄 Legal</option></select><span style="flex:1"></span><button class="btn" id="bPdf2">⬇ PDF</button><button class="btn ol" id="bPrint2">🖨 প্রিন্ট</button></div>
+ <div id="teOut"></div>
+</section>
+
+<section id="p-sm" class="pn"><div class="bar"><select class="orientSel" style="width:auto;font-weight:700"><option value="land">↔ আড়াআড়ি (Landscape)</option><option value="port">↕ লম্বালম্বি (Portrait)</option></select><select class="paperSel" style="width:auto;font-weight:700"><option value="a4">📄 A4</option><option value="legal">📄 Legal</option></select><span style="flex:1"></span><button class="btn" id="bPdf3">⬇ PDF</button><button class="btn ol" id="bPrint3">🖨 প্রিন্ট</button></div><div class="mut" style="margin-bottom:6px">কোন শিক্ষক সপ্তাহে কোন দিন কোন পিরিয়ডে কোন শ্রেণিতে ক্লাস পাবেন, আর কোন পিরিয়ডগুলো তাঁর বিরতি (ফাঁকা) থাকবে।</div><div id="smOut"></div></section>
+<section id="p-ck" class="pn"><div id="ckOut"></div></section>
+
+<div id="credf"></div>
+<div id="mod"><div class="mb"><b id="mT"></b><label class="fl">শিক্ষক</label><select id="mSel"></select><label class="fl">কোথায় বদলাবেন</label><select id="mScope"><option value="cell">শুধু এই ঘর</option><option value="subj">এই শাখার এই বিষয়ের সব ঘর</option></select><div class="g2" style="margin-top:12px"><button class="btn ol" id="mC">বাতিল</button><button class="btn" id="mY">ঠিক আছে</button></div></div></div>
+<div id="toast"></div><div id="printRoot"></div>
+
+<script>
+'use strict';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const BN='০১২৩৪৫৬৭৮৯',bn=n=>String(n).replace(/[0-9]/g,d=>BN[d]);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200);}
+
+/* ====== ন্যাপ ২০২৭ ছক (পিডিএফ থেকে হুবহু) ====== */
+const DAYS=['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার'];
+const BO='বাংলা',EN='ইংরেজি',MA='গণিত',SC='বিজ্ঞান',BW='বাংলাদেশ ও বিশ্বপরিচয়',RE='ধর্ম শিক্ষা',AR='শিল্পকলা',PH='শারীরিক ও মানসিক স্বাস্থ্য শিক্ষা',RD='বইপড়া',SR='এসআরএম',CU='বাংলাদেশের সংস্কৃতি',SP='খেলাধুলা',IN='সমন্বিত (সা.বি. ও প্রা.বি.)';
+const W12=PH+'/'+AR,W12b=AR+'/'+PH,T12='খেলাধুলা/সহশিক্ষা কার্যক্রম/কাবিং/'+SR;
+// ১ম–২য় শ্রেণি (এক ও দুই শিফটে একই বিষয়-ক্রম)
+const G12={
+ 1:[[BO,EN,MA,RE],[BO,EN,MA,IN],[BO,EN,MA,RE],[BO,EN,MA,W12],[BO,EN,MA,T12]],
+ 2:[[MA,BO,EN,RE],[MA,BO,EN,IN],[MA,BO,EN,RE],[MA,BO,EN,W12b],[MA,BO,EN,T12]]};
+const PHs=PH,PHs2=PH;
+// ৩য়–৫ম, এক শিফট (৬টি পিরিয়ড + ৭ম পিরিয়ড কার্যক্রম)
+const G35S={
+ 3:[[BO,EN,MA,SC,BW,RE],[BO,EN,MA,BW,SC,AR],[BO,EN,MA,SC,BW,PH],[BO,EN,MA,RE,RD,AR],[BO,EN,MA,RE,PH,SR]],
+ 4:[[MA,BO,EN,BW,SC,CU],[MA,BO,EN,SC,BW,SR],[MA,BO,EN,CU,RE,RD],[MA,BO,EN,RE,SP,SP],[MA,BO,EN,BW,RE,SC]],
+ 5:[[EN,MA,BO,RE,BW,AR],[EN,MA,BO,BW,SC,PH],[EN,MA,BO,RE,AR,RD],[EN,MA,BO,SC,RE,PH],[EN,MA,BO,SC,BW,SR]]};
+const P7S=['খেলাধুলা/সহশিক্ষাক্রমিক কাজ/নিরাময়মূলক কাজ','খেলাধুলা/সহশিক্ষাক্রমিক কাজ/নিরাময়মূলক কাজ','খেলাধুলা/সহশিক্ষাক্রমিক কাজ/নিরাময়মূলক কাজ','খেলাধুলা/সহশিক্ষাক্রমিক কাজ/নিরাময়মূলক কাজ','স্টাফ মিটিং/খেলাধুলা'];
+// ৩য়–৫ম, দুই শিফট (৫টি পিরিয়ড)
+const XS='খেলাধুলা/সহশিক্ষাক্রমিক কার্যক্রম/কাবিং/'+SR;
+const G35D={
+ 3:[[BO,EN,MA,SC,BW],[BO,EN,MA,SC,AR],[BO,EN,MA,BW,RE],[BO,EN,MA,RE,PH],[BO,EN,MA,SC,XS]],
+ 4:[[MA,BO,EN,RE,SC],[MA,BO,EN,RE,BW],[MA,BO,EN,SC,CU],[MA,BO,EN,SP,SP+'/সহশিক্ষাক্রমিক কার্যক্রম'],[MA,BO,SC,EN,BW]],
+ 5:[[EN,MA,BO,BW,SC],[EN,MA,BO,AR,SC],[EN,MA,BO,RE,BW],[EN,MA,BO,RE,PH],[EN,MA,BO,SC,XS+'/স্টাফ মিটিং']]};
+// সময়সূচি
+const COLS={
+ s12:[{k:'asm',l:'দৈনিক সমাবেশ',t:'৯:০০–৯:২৫'},{p:1,t:'৯:২৫–১০:২৫',m:60},{p:2,t:'১০:২৫–১১:১৫',m:50},{k:'brk',l:'টিফিন বিরতি',t:'১১:১৫–১১:২৫'},{p:3,t:'১১:২৫–১২:১৫',m:50},{p:4,t:'১২:১৫–১:০০',m:45}],
+ s35:[{k:'asm',l:'দৈনিক সমাবেশ',t:'৯:০০–৯:২৫'},{p:1,t:'৯:২৫–১০:২৫',m:60},{p:2,t:'১০:২৫–১১:১৫',m:50},{k:'brk',l:'টিফিন বিরতি',t:'১১:১৫–১১:২৫'},{p:3,t:'১১:২৫–১২:১৫',m:50},{p:4,t:'১২:১৫–১:০০',m:45},{k:'brk',l:'বিরতি',t:'১:০০–১:৫০'},{p:5,t:'১:৫০–২:৩৫',m:45},{p:6,t:'২:৩৫–৩:২০',m:45},{p:7,t:'৩:২০–৪:০০',m:40}],
+ d12:[{p:1,t:'৯:০০–৯:৫০',m:50},{p:2,t:'৯:৫০–১০:৩০',m:40},{p:3,t:'১০:৩০–১১:১০',m:40},{p:4,t:'১১:১০–১১:৪৫',m:35},{k:'asm',l:'দৈনিক সমাবেশ',t:'১১:৪৫–১২:০৫'}],
+ d35:[{k:'asm',l:'দৈনিক সমাবেশ',t:'১১:৪৫–১২:০৫'},{p:1,t:'১২:০৫–১২:৪৫',m:40},{p:2,t:'১২:৪৫–১:২৫',m:40},{k:'brk',l:'বিরতি',t:'১:২৫–২:১৫'},{p:3,t:'২:১৫–২:৫৫',m:40},{p:4,t:'২:৫৫–৩:৩৫',m:40},{p:5,t:'৩:৩৫–৪:১৫',m:40}]};
+const ORD=['১ম','২য়','৩য়','৪র্থ','৫ম','৬ষ্ঠ','৭ম'];
+// প্রাক-প্রাথমিক (ন্যাপের ছক)
+const PRE={
+ pre4:{title:'প্রাক-প্রাথমিক (৪+ বয়সি) শিশুদের শিক্ষা কার্যক্রমের সাপ্তাহিক রুটিন',dur:'দৈনিক সময়: ২:০০ ঘণ্টা',
+  cols:[['দৈনিক সমাবেশ ও ব্যায়াম','১০ মি.'],['ভাষা ও যোগাযোগ','১৫ মি.'],['সৃজনশীলতা ও নান্দনিকতা এবং মূল্যবোধ ও নৈতিকতা','১৫ মি.'],['গণিত ও যুক্তি এবং বিজ্ঞান ও প্রযুক্তি','১৫ মি.'],['বিরাম','১০ মি.'],['নির্দেশনা খেলা এবং পরিবেশ ও জলবায়ু','১৫ মি.'],['শারীরিক-মানসিক স্বাস্থ্য ও সুরক্ষা এবং সামাজিক ও আবেগিক','১৫ মি.'],['ইচ্ছেমতো খেলা','১৫ মি.'],['সমাপনী','১০ মি.']],
+  rows:[['দৈনিক সমাবেশ ও ব্যায়াম','ছড়া','চারুকলা','গণিত ও যুক্তি','শ্রেণিকক্ষের ভিতরের খেলা','শারীরিক-মানসিক স্বাস্থ্য','ইচ্ছেমতো খেলা','ছড়ায় ছড়ায় শেষ করা'],
+   ['দৈনিক সমাবেশ ও ব্যায়াম','গান','চারুকলা','গণিত ও যুক্তি','শ্রেণিকক্ষের ভিতরের খেলা','সুরক্ষা','ইচ্ছেমতো খেলা','ছড়ায় ছড়ায় শেষ করা'],
+   ['দৈনিক সমাবেশ ও ব্যায়াম','গল্প','কারুকলা','গণিত ও যুক্তি','বাইরের খেলা','শারীরিক-মানসিক স্বাস্থ্য','ইচ্ছেমতো খেলা','ছড়ায় ছড়ায় শেষ করা'],
+   ['দৈনিক সমাবেশ ও ব্যায়াম','প্রাক লিখন (ইচ্ছেমতো আঁকা)','কারুকলা','বিজ্ঞান ও প্রযুক্তি','পরিবেশ ও জলবায়ু','শারীরিক-মানসিক স্বাস্থ্য','ইচ্ছেমতো খেলা','ছড়ায় ছড়ায় শেষ করা'],
+   ['দৈনিক সমাবেশ ও ব্যায়াম','কথোপকথন, অভিজ্ঞতার গল্প, প্রাক-পঠন, পঞ্চ-ইন্দ্রিয়ের ব্যবহার','সৌন্দর্যবোধ/মূল্যবোধ ও নৈতিকতা','বিজ্ঞান ও প্রযুক্তি','বাইরের খেলা','সামাজিক ও আবেগিক','ইচ্ছেমতো খেলা','ছড়ায় ছড়ায় শেষ করা']],brkAt:4},
+ pre5:{title:'প্রাক-প্রাথমিক (৫+ বয়সি) শিশুদের শিক্ষা কার্যক্রমের সাপ্তাহিক রুটিন',dur:'দৈনিক সময়: ২ ঘণ্টা ৩০ মিনিট',
+  cols:[['দৈনিক সমাবেশ ও ব্যায়াম','১০ মি.'],['ভাষা ও যোগাযোগ','১৫ মি.'],['সৃজনশীলতা ও নান্দনিকতা এবং মূল্যবোধ ও নৈতিকতা','২০ মি.'],['ভাষা ও যোগাযোগ','২০ মি.'],['বিরাম','১০ মি.'],['গণিত ও যুক্তি এবং বিজ্ঞান ও প্রযুক্তি','২০ মি.'],['নির্দেশনা খেলা এবং পরিবেশ ও জলবায়ু','২০ মি.'],['শারীরিক-মানসিক স্বাস্থ্য ও সুরক্ষা এবং সামাজিক ও আবেগিক','২০ মি.'],['ইচ্ছেমতো খেলা ও মজা করে শেষ করি','১৫ মি.']],
+  rows:[['দৈনিক সমাবেশ ও ব্যায়াম','ছড়া','চারুকলা','শোনা-বলা, প্রাক-পঠন, প্রাক-লিখন','গণিত ও যুক্তি','শ্রেণিকক্ষের ভিতরের খেলা','শারীরিক-মানসিক স্বাস্থ্য','ইচ্ছেমতো খেলা ও মজা করে শেষ করি'],
+   ['দৈনিক সমাবেশ ও ব্যায়াম','ছড়া','চারুকলা','শোনা-বলা, প্রাক-পঠন, প্রাক-লিখন','গণিত ও যুক্তি','শ্রেণিকক্ষের ভিতরের খেলা','সুরক্ষা','ইচ্ছেমতো খেলা ও মজা করে শেষ করি'],
+   ['দৈনিক সমাবেশ ও ব্যায়াম','গান','কারুকলা','শোনা-বলা, প্রাক-পঠন, প্রাক-লিখন','গণিত ও যুক্তি','বাইরের খেলা','শারীরিক-মানসিক স্বাস্থ্য','ইচ্ছেমতো খেলা ও মজা করে শেষ করি'],
+   ['দৈনিক সমাবেশ ও ব্যায়াম','গল্প','কারুকলা','শোনা-বলা, প্রাক-পঠন, প্রাক-লিখন','গণিত ও যুক্তি','বাইরের খেলা','শারীরিক-মানসিক স্বাস্থ্য','ইচ্ছেমতো খেলা ও মজা করে শেষ করি'],
+   ['দৈনিক সমাবেশ ও ব্যায়াম','গল্প','সৌন্দর্যবোধ/মূল্যবোধ ও নৈতিকতা','শোনা-বলা, প্রাক-পঠন, প্রাক-লিখন','বিজ্ঞান ও প্রযুক্তি','পরিবেশ ও জলবায়ু','সামাজিক ও আবেগিক','ইচ্ছেমতো খেলা ও মজা করে শেষ করি']],brkAt:4}};
+
+/* ====== অবস্থা ====== */
+const KEY='napeWeekly2027_v1';
+const DEF={school:'দক্ষিণ চাঁদখালী সরকারি প্রাথমিক বিদ্যালয়',year:'২০২৭',shift:'single',tc:8,hm:10,view:'cls',paper:'a4',orient:'land',preFree:true,preN:{pre4:3,pre5:3},showT:true,names:{},br:{pre4:0,pre5:1,c1:1,c2:1,c3:1,c4:1,c5:1},R:null,ov:{},p7:null};
+let S;
+function load(){try{const r=JSON.parse(localStorage.getItem(KEY)||'null');S=Object.assign(JSON.parse(JSON.stringify(DEF)),r||{});S.br=Object.assign({},DEF.br,(r||{}).br||{});S.preN=Object.assign({pre4:3,pre5:3},(r||{}).preN||{});if(!r||r.preNv!==2){S.preN={pre4:3,pre5:3};S.preNv=2;}}catch(e){S=JSON.parse(JSON.stringify(DEF));}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+const tname=i=>S.names[i]||(i===0?'প্রধান শিক্ষক':'সহকারী শিক্ষক '+bn(i));
+
+/* ====== সেকশন ও ঘর ====== */
+const BL0=['ক','খ','গ'];
+const BL={};
+function blc(key,b){return (+S.br[key]||0)>1?BL0[b]:'';}
+function sections(){const o=[];for(const c of [1,2,3,4,5])for(let b=0;b<(+S.br['c'+c]||0);b++)o.push({key:c+'_'+b,cls:c,b,label:bn(c)+(c===1?'ম':c===2?'য়':c===3?'য়':c===4?'র্থ':'ম')+' শ্রেণি'+(((+S.br['c'+c]||0)>1)?' ('+BL0[b]+')':''),grp:c<=2?'12':'35'});return o;}
+function preSections(){const o=[];for(const k of ['pre5','pre4'])for(let b=0;b<(+S.br[k]||0);b++)o.push({key:k+'_'+b,k,b,label:'প্রাক-প্রাথমিক ('+(k==='pre5'?'৫+':'৪+')+')'+(((+S.br[k]||0)>1)?' ('+BL0[b]+')':'')});return o;}
+function gridOf(sec){const dbl=S.shift==='double';if(sec.cls<=2)return G12[sec.cls];return (dbl?G35D:G35S)[sec.cls];}
+const slotOf=(sec,d,p)=>(S.shift==='double'?(sec.cls<=2?'M':'A'):'S')+'|'+d+'|'+p;
+const periodsOf=sec=>sec.cls<=2?4:(S.shift==='double'?5:6);
+const colsKey=grp=>S.shift==='double'?(grp==='12'?'d12':'d35'):(grp==='12'?'s12':'s35');
+// পূর্ব-শিক্ষক নির্ধারণ
+function preTeachers(){const ps=preSections(),m={};ps.forEach((s,i)=>{m[s.key]=Math.min(1+i,Math.max(1,(+S.tc||8)-1));});return m;}
+const PREP=3;
+function preNn(type){return Math.min(PREP,+(S.preN&&S.preN[type])||PREP);}
+function preWho(ps){const pt=preTeachers(),n=preNn(ps.k),o=pt[ps.key];let x='<b>'+esc(tname(o))+'</b> ('+(n>=2?'১ম–'+ORD[n-1]:'১ম')+' পিরিয়ড)';for(let k=n+1;k<=PREP;k++){const t=tidOf(ps.key,0,k);if(t!=null)x+='; <b>'+esc(tname(t))+'</b> ('+ORD[k-1]+' পিরিয়ড)';}return x;}
+function preN(t){const pt=preTeachers();let n=0;for(const k in pt)if(pt[k]===t){const type=k.split('_')[0];n=Math.max(n,preNn(type));}return n;}
+function preBusy(t,slot){const n=preN(t);if(!n)return false;const [g,d,p]=slot.split('|');if(S.shift==='double'){if(g!=='M')return false;return !S.preFree||+p<=n;}if(!S.preFree)return true;return +p<=n;}
+
+/* ====== শিক্ষক বণ্টন ====== */
+const fam=x=>[BO,EN,MA,SC,BW,RE].includes(x)?x:'আনুষঙ্গিক';
+function solveOnce(){
+ const tc=+S.tc||8,secs=sections();const hmMax=+S.hm||0;
+ const busy={},load=Array(tc).fill(0),subjOf=Array.from({length:tc},()=>({}));
+ const isBusy=(t,slot)=>(busy[t]&&busy[t][slot])||preBusy(t,slot);
+ const mark=(t,slot)=>{(busy[t]=busy[t]||{})[slot]=1;};
+ const units=[];
+ for(const sec of secs){const g=gridOf(sec),m={};for(let d=0;d<5;d++)for(let p=0;p<periodsOf(sec);p++){const sub=g[d][p],k=sec.key+'|'+sub;(m[k]=m[k]||{sec,sub,cells:[]}).cells.push({d,p:p+1,slot:slotOf(sec,d,p+1)});}
+  Object.values(m).forEach(u=>units.push(u));}
+ {const pt0=preTeachers();for(const ps of preSections()){const n=preNn(ps.k);load[pt0[ps.key]]+=5*n;for(let k=n+1;k<=PREP;k++){const cells=[];for(let d=0;d<5;d++)cells.push({d,p:k,slot:(S.shift==='double'?'M':'S')+'|'+d+'|'+k});units.push({sec:{key:ps.key,cls:0,b:ps.b},sub:'প্রাক-প্রাথমিক',cells,excl:pt0[ps.key]});}}}
+ const R={};let conflicts=0,splits=0;
+ const regs=[];const secDay={};const sdk=(t,u,c)=>t+'|'+u.sec.key+'|'+c.d;const okR=(t,u,c)=>u.sec.cls===0||!secDay[sdk(t,u,c)];const put=(u,c,t)=>{if(u.sec.cls>0)secDay[sdk(t,u,c)]=(secDay[sdk(t,u,c)]||0)+1;R[u.sec.key+'|'+c.d+'|'+c.p]=t;mark(t,c.slot);load[t]++;subjOf[t][fam(u.sub)]=1;regs.push({u,c,key:u.sec.key+'|'+c.d+'|'+c.p});};
+ let hmLeft=hmMax;const done=new Set();
+ // প্রধান শিক্ষক: ১ম পিরিয়ডে (গণিত/ইংরেজি), এরপর শেষ পিরিয়ড, তারপর ২য়, শেষের আগেরটি… (প্রতি ৫টি = একটি পিরিয়ড সারা সপ্তাহ); ক শাখা ও উঁচু শ্রেণি আগে
+ {const uMap={};units.forEach(u=>{uMap[u.sec.key+'|'+u.sub]=u;});
+  const cand=secs.filter(x=>x.cls>=3),pool0=(cand.length?cand:secs).slice().sort((a,b)=>(a.b>0)-(b.b>0)||b.cls-a.cls);
+  const maxP=pool0.length?Math.max(...pool0.map(periodsOf)):0,order=[];for(let a=1,z=maxP;a<=z;a++,z--){order.push(a);if(z!==a)order.push(z);}
+  const bad=/স্টাফ|খেলাধুলা|সহশিক্ষা/;const hmUsed=new Set();
+  for(const p of order){if(hmLeft<5)break;let best=null;
+   for(const sec of pool0){if(p>periodsOf(sec))continue;const cells=[];let badc=0,ok=true;
+    for(let d=0;d<5;d++){const sub=gridOf(sec)[d][p-1],slot=slotOf(sec,d,p);if(bad.test(sub))badc++;if(isBusy(0,slot)){ok=false;break;}cells.push({d,p,slot,sub});}
+    if(!ok)continue;const core=(p===1&&[MA,EN].includes(gridOf(sec)[0][0]))?0:1;const sc=badc*100+core*10+sec.b*3+(5-sec.cls)+(hmUsed.has(sec.key)?1000:0);if(!best||sc<best.sc)best={sc,sec,cells};}
+   if(best){hmUsed.add(best.sec.key);for(const cc of best.cells){const u=uMap[best.sec.key+'|'+cc.sub];const idx=u.cells.findIndex(x=>x.d===cc.d&&x.p===cc.p);const c=u.cells[idx];put(u,c,0);u.cells.splice(idx,1);}hmLeft-=5;}}
+  units.forEach(u=>{if(!u.cells.length)done.add(u);});}
+ const FO=[BO,EN,MA,SC,BW,RE];const fi=u=>{const i=FO.indexOf(u.sub);return i<0?9:i};const rest=units.filter(u=>!done.has(u)).sort((a,b)=>fi(a)-fi(b)||b.cells.length-a.cells.length||Math.random()-.5);
+ const pool=[];for(let t=1;t<tc;t++)pool.push(t);
+ for(const u of rest){
+  const dd=u.cells.map(c=>c.d),selfDup=u.sec.cls>0&&new Set(dd).size<dd.length;const feas=selfDup?[]:pool.filter(t=>t!==u.excl&&u.cells.every(c=>!isBusy(t,c.slot)&&okR(t,u,c)));
+  if(feas.length){let best=null,bc=1e9;for(const t of feas){const cost=(load[t]+u.cells.length)*2+(subjOf[t][fam(u.sub)]?0:25+8*Object.keys(subjOf[t]).length)+Math.random()*1.5;if(cost<bc){bc=cost;best=t;}}u.cells.forEach(c=>put(u,c,best));continue;}
+  splits++;
+  for(const c of u.cells){let f=pool.filter(t=>t!==u.excl&&!isBusy(t,c.slot)&&okR(t,u,c));if(!f.length)f=pool.filter(t=>t!==u.excl&&!isBusy(t,c.slot));let t;if(f.length){t=f.reduce((a,b)=>(load[a]+(subjOf[a][fam(u.sub)]?0:6)+Math.random())<(load[b]+(subjOf[b][fam(u.sub)]?0:6)+Math.random())?a:b);}else{conflicts++;t=pool.reduce((a,b)=>load[a]<=load[b]?a:b);}put(u,c,t);}
+ }
+ // শিক্ষকদের ক্লাস সংখ্যা সমান করার ধাপ (কনফ্লিক্ট না বাড়িয়ে)
+ if(conflicts===0&&tc>2){
+  const moveOK=(cells,B)=>{const seen=new Set();return cells.every(x=>{const k=x.u.sec.cls>0?x.u.sec.key+'|'+x.c.d:null;if(k){if(seen.has(k))return false;seen.add(k);}return !isBusy(B,x.c.slot)&&B!==x.u.excl&&okR(B,x.u,x.c);});};
+  const isBusyAfter=()=>false;
+  const doMove=(cells,A,B)=>{for(const x of cells){if(x.u.sec.cls>0){secDay[sdk(A,x.u,x.c)]--;secDay[sdk(B,x.u,x.c)]=(secDay[sdk(B,x.u,x.c)]||0)+1;}delete busy[A][x.c.slot];mark(B,x.c.slot);R[x.key]=B;x.t=B;}load[A]-=cells.length;load[B]+=cells.length;cells.forEach(x=>{subjOf[B][fam(x.u.sub)]=1;});};
+  for(let it=0;it<300;it++){
+   const ids=[];for(let t=1;t<tc;t++)ids.push(t);const hi=ids.slice().sort((a,b)=>load[b]-load[a]),lo=ids.slice().sort((a,b)=>load[a]-load[b]);let moved=false;
+   outer:for(const A of hi){for(const B of lo){const diff=load[A]-load[B];if(diff<=1)break;
+     const mine=regs.filter(x=>R[x.key]===A);
+     const byU=new Map();mine.forEach(x=>{(byU.get(x.u)||byU.set(x.u,[]).get(x.u)).push(x);});
+     let best=null;for(const cells of byU.values()){const k=cells.length;if(k>=diff)continue;if(!moveOK(cells,B))continue;const gain=diff-Math.abs(diff-2*k);if(gain>0&&(!best||gain>best.g))best={g:gain,cells};}
+     if(!best&&diff>3){const sp=u=>{const ts=new Set(regs.filter(y=>y.u===u).map(y=>R[y.key]));return ts.size>1};const cand=mine.filter(x=>moveOK([x],B)).sort((p,q)=>(sp(q.u)?1:0)-(sp(p.u)?1:0));if(cand.length)best={g:1,cells:[cand[0]]};}
+     if(best){doMove(best.cells,A,B);moved=true;break outer;}
+     if(diff>3){for(const x of mine){for(const C of ids){if(C===A||C===B||!moveOK([x],C))continue;const ys=regs.filter(y=>R[y.key]===C&&y!==x);const y=ys.find(y=>!isBusyAfter(B,y,x,C)&&moveOK([y],B));if(y){doMove([x],A,C);doMove([y],C,B);moved=true;break outer;}}}}}}
+   if(!moved)break;}
+ }
+ // ৭ম পিরিয়ড (এক শিফট, ৩য়–৫ম থাকলে): প্রতিদিন একজন তত্ত্বাবধায়ক
+ if(conflicts===0){
+  const cs=regs.filter(x=>x.u.sec.cls>0);
+  for(let it=0;it<400;it++){let fixed=false;
+   for(const x of cs){const A=R[x.key];if(secDay[sdk(A,x.u,x.c)]<=1)continue;
+    for(const y of cs){if(y===x||y.c.slot!==x.c.slot||y.u.sec.key===x.u.sec.key)continue;const B=R[y.key];if(B===A)continue;
+     if(secDay[sdk(B,x.u,x.c)]||secDay[sdk(A,y.u,y.c)])continue;
+     secDay[sdk(A,x.u,x.c)]--;secDay[sdk(B,y.u,y.c)]--;secDay[sdk(B,x.u,x.c)]=1;secDay[sdk(A,y.u,y.c)]=1;
+     R[x.key]=B;R[y.key]=A;subjOf[B][fam(x.u.sub)]=1;subjOf[A][fam(y.u.sub)]=1;fixed=true;break;}
+    if(fixed)break;}
+   if(!fixed)break;}
+ }
+ const p7={};
+ if(S.shift==='single'&&secs.some(s=>s.cls>=3)){for(let d=0;d<4;d++){const slot='S|'+d+'|7';const f=Array.from({length:tc},(_,i)=>i).filter(t=>!isBusy(t,slot)&&(t!==0||hmLeft>0||true));
+   const cand=f.filter(t=>t!==0);const t=(cand.length?cand:f).reduce((a,b)=>load[a]<=load[b]?a:b);p7[d]=t;mark(t,slot);load[t]++;}}
+ let repeats=0;{const m={};for(const x of regs){if(x.u.sec.cls===0)continue;const k=R[x.key]+'|'+x.u.sec.key+'|'+x.c.d;m[k]=(m[k]||0)+1;}for(const k in m)if(m[k]>1)repeats+=m[k]-1;}
+ const nonHm=load.slice(1),spread=nonHm.length?Math.max(...nonHm)-Math.min(...nonHm):0;
+ let pairs=0;subjOf.forEach(o=>pairs+=Object.keys(o).length);
+ return{R,p7,score:conflicts*1e6+repeats*5e4+splits*1e3+spread*45+pairs*20,repeats,conflicts,splits,spread,pairs};
+}
+function generate(){
+ let best=null;for(let i=0;i<250;i++){const r=solveOnce();if(!best||r.score<best.score)best=r;if(r.conflicts===0&&r.repeats===0&&r.splits===0&&r.spread<=2&&i>=60)break;}
+ S.R=best.R;S.p7=best.p7;S.ov={};save();
+}
+const tidOf=(secKey,d,p)=>{const k=secKey+'|'+d+'|'+p;return S.ov[k]!=null?S.ov[k]:S.R[k];};
+function analyse(){
+ const secs=sections(),occ={},conf=new Set(),load={};let total=0;
+ const add=(t,slot,key)=>{const k=t+'#'+slot;(occ[k]=occ[k]||[]).push(key);};
+ for(const sec of secs){const g=gridOf(sec);for(let d=0;d<5;d++)for(let p=1;p<=periodsOf(sec);p++){const t=tidOf(sec.key,d,p);if(t==null)continue;add(t,slotOf(sec,d,p),sec.key+'|'+d+'|'+p);load[t]=(load[t]||0)+1;total++;}}
+ {const pt=preTeachers();for(const ps of preSections()){const n=preNn(ps.k),o=pt[ps.key];for(let d=0;d<5;d++)for(let k=1;k<=PREP;k++){if(k<=n){load[o]=(load[o]||0)+1;}else{const t=tidOf(ps.key,d,k);if(t!=null){add(t,(S.shift==='double'?'M':'S')+'|'+d+'|'+k,ps.key+'|'+d+'|'+k);load[t]=(load[t]||0)+1;total++;}}}}}
+ if(S.shift==='single'&&S.p7)for(const d in S.p7){add(S.p7[d],'S|'+d+'|7','p7|'+d);load[S.p7[d]]=(load[S.p7[d]]||0)+1;}
+ let nconf=0;for(const k in occ)if(occ[k].length>1){nconf++;occ[k].forEach(x=>conf.add(x));}
+ // প্রাক শিক্ষক ও অন্য ক্লাসের সংঘর্ষ (উপলব্ধতা নিয়ম)
+ let busyViol=0;for(const sec of secs)for(let d=0;d<5;d++)for(let p=1;p<=periodsOf(sec);p++){const t=tidOf(sec.key,d,p);if(t!=null&&preBusy(t,slotOf(sec,d,p))){busyViol++;conf.add(sec.key+'|'+d+'|'+p);}}
+ let nrep=0;{const m={};for(const sec of secs)for(let d=0;d<5;d++)for(let p=1;p<=periodsOf(sec);p++){const t=tidOf(sec.key,d,p);if(t==null)continue;const k=t+'|'+sec.key+'|'+d;(m[k]=m[k]||[]).push(sec.key+'|'+d+'|'+p);}for(const k in m)if(m[k].length>1){nrep+=m[k].length-1;m[k].forEach(x=>conf.add(x));}}
+ return{conf,nconf,busyViol,nrep,load,total};
+}
+
+/* ====== রেন্ডার ====== */
+function headCols(ck){return COLS[ck];}
+function classTable(sec,an,withT,forPrint){
+ const ck=colsKey(sec.grp),cols=headCols(ck),nP=periodsOf(sec);
+ let h='<table class="rt"><thead><tr><th>বার</th>';
+ cols.forEach(c=>{if(c.p){h+='<th>'+ORD[c.p-1]+' পিরিয়ড<span class="tm">'+c.t+' ('+bn(c.m)+' মি.)</span></th>';}else h+='<th>'+esc(c.l)+'<span class="tm">'+c.t+'</span></th>';});
+ h+='</tr></thead><tbody>';
+ for(let d=0;d<5;d++){h+='<tr><td class="dy">'+DAYS[d]+'</td>';
+  cols.forEach(c=>{
+   if(c.p){
+    if(c.p>nP){ // ৭ম পিরিয়ড (এক শিফট ৩য়–৫ম)
+     if(c.p===7){const t=S.p7?S.p7[d]:null;const cf=an.conf.has('p7|'+d);h+='<td class="'+(cf?'cf':'')+'"><span class="sb">'+esc(P7S[d])+'</span>'+(withT&&t!=null?'<span class="tn">'+esc(tname(t))+'</span>':'')+(d===4?'<span class="tn">সকল শিক্ষক</span>':'')+'</td>';}
+     return;}
+    const sub=gridOf(sec)[d][c.p-1],t=tidOf(sec.key,d,c.p),cf=an.conf.has(sec.key+'|'+d+'|'+c.p);
+    h+='<td class="c'+(cf?' cf':'')+'" data-k="'+sec.key+'|'+d+'|'+c.p+'"><span class="sb">'+esc(sub)+'</span>'+(withT&&t!=null?'<span class="tn">'+esc(tname(t))+'</span>':'')+'</td>';
+   }else if(d===0){h+='<td class="vt" rowspan="5">'+esc(c.l)+'</td>';}
+  });
+  h+='</tr>';}
+ return h+'</tbody></table>';
+}
+
+function dayTable(d,grp,an,wt){
+ const dbl=S.shift==='double';const ck=!dbl?'s35':(grp==='M'?'d12':'d35'),cols=COLS[ck];
+ const secs=sections().filter(x=>!dbl||(grp==='M'?x.cls<=2:x.cls>=3));if(!secs.length)return '';
+ const n35=secs.filter(x=>x.cls>=3).length,first35=secs.find(x=>x.cls>=3);
+ let h='<table class="rt"><thead><tr><th>শ্রেণি</th>';
+ cols.forEach(c=>{h+=c.p?'<th>'+ORD[c.p-1]+' পিরিয়ড<span class="tm">'+c.t+' ('+bn(c.m)+' মি.)</span></th>':'<th>'+esc(c.l)+'<span class="tm">'+c.t+'</span></th>';});
+ h+='</tr></thead><tbody>';
+ secs.forEach((sec,ri)=>{h+='<tr><td class="dy">'+esc(sec.label.replace(' শ্রেণি',''))+'</td>';const nP=periodsOf(sec);
+  cols.forEach(c=>{
+   if(c.p){
+    if(c.p>nP){
+     if(c.p===7){if(sec===first35){const t=S.p7?S.p7[d]:null,cf=an.conf.has('p7|'+d);h+='<td rowspan="'+n35+'" class="'+(cf?'cf':'')+'"><span class="sb">'+esc(P7S[d])+'</span>'+(wt&&t!=null?'<span class="tn">'+esc(tname(t))+'</span>':'')+'</td>';}else if(sec.cls<=2)h+='<td style="background:#f8fafc">—</td>';}
+     else h+='<td style="background:#f8fafc">—</td>';
+     return;}
+    const sub=gridOf(sec)[d][c.p-1],t=tidOf(sec.key,d,c.p),cf=an.conf.has(sec.key+'|'+d+'|'+c.p);
+    h+='<td class="c'+(cf?' cf':'')+'" data-k="'+sec.key+'|'+d+'|'+c.p+'"><span class="sb">'+esc(sub)+'</span>'+(wt&&t!=null?'<span class="tn">'+esc(tname(t))+'</span>':'')+'</td>';
+   }else if(ri===0)h+='<td class="vt2" rowspan="'+secs.length+'">'+esc(c.l)+'</td>';
+  });h+='</tr>';});
+ return h+'</tbody></table>';}
+function dayPage(d,an,wt){
+ let h=pageHead('দিনভিত্তিক ক্লাস রুটিন — '+DAYS[d]+', '+S.year,shiftLabel()+'র জন্য ন্যাপ ছক');
+ if(S.shift==='double'){const a=dayTable(d,'M',an,wt),b=dayTable(d,'D',an,wt);if(a)h+='<h4 class="rh">১ম পালা (১ম–২য় শ্রেণি)</h4>'+a;if(b)h+='<h4 class="rh">২য় পালা (৩য়–৫ম শ্রেণি)</h4>'+b;}
+ else h+=dayTable(d,'S',an,wt);
+ const pt=preTeachers(),ps=preSections();
+ if(ps.length){h+='<h4 class="rh">প্রাক-প্রাথমিক</h4><table class="rt"><tbody>'+ps.map(x=>'<tr><td class="dy">'+esc(x.label)+'<span class="tn">'+preWho(x)+'</span></td><td style="text-align:left">'+PRE[x.k].rows[d].map(esc).join(' → ')+'</td></tr>').join('')+'</tbody></table>';}
+ return h;}
+
+function weekRows(d,secs,cols,an,wt,first,span){
+ const n35=secs.filter(x=>x.cls>=3).length,first35=secs.find(x=>x.cls>=3),dbl=S.shift==='double';let h='';
+ secs.forEach((sec,ri)=>{h+='<tr>'+(ri===0?'<td class="dy" rowspan="'+secs.length+'">'+DAYS[d]+'</td>':'')+'<td class="dy">'+esc(sec.label.replace(' শ্রেণি',''))+'</td>';const nP=periodsOf(sec);
+  cols.forEach(c=>{
+   if(c.p){
+    if(c.p>nP){
+     if(c.p===7){if(sec===first35){const t=S.p7?S.p7[d]:null,cf=an.conf.has('p7|'+d);h+='<td rowspan="'+n35+'" class="'+(cf?'cf':'')+'"><span class="sb">'+esc(P7S[d])+'</span>'+(wt&&t!=null?'<span class="tn">'+esc(tname(t))+'</span>':'')+'</td>';}else if(sec.cls<=2)h+='<td style="background:#f8fafc">—</td>';}
+     else h+='<td style="background:#f8fafc">—</td>';return;}
+    const sub=gridOf(sec)[d][c.p-1],t=tidOf(sec.key,d,c.p),cf=an.conf.has(sec.key+'|'+d+'|'+c.p);
+    h+='<td class="c'+(cf?' cf':'')+'" data-k="'+sec.key+'|'+d+'|'+c.p+'"><span class="sb">'+esc(sub)+'</span>'+(wt&&t!=null?'<span class="tn">'+esc(tname(t))+'</span>':'')+'</td>';
+   }else if(first&&ri===0)h+='<td class="vt2" rowspan="'+span+'">'+esc(c.l)+'</td>';
+  });h+='</tr>';});
+ return h;}
+function weekPages(an,wt){
+ const dbl=S.shift==='double',groups=dbl?[['M','১ম পালা (১ম–২য় শ্রেণি)'],['D','২য় পালা (৩য়–৫ম শ্রেণি)']]:[['S','']],pages=[];
+ for(const [g,lab] of groups){
+  const ck=!dbl?'s35':(g==='M'?'d12':'d35'),cols=COLS[ck];
+  const secs=sections().filter(x=>!dbl||(g==='M'?x.cls<=2:x.cls>=3));if(!secs.length)continue;
+  const per=Math.max(1,Math.floor(26/secs.length));
+  for(let a=0;a<5;a+=per){const ds=[];for(let d=a;d<Math.min(5,a+per);d++)ds.push(d);
+   let h='<table class="rt wk"><thead><tr><th>বার</th><th>শ্রেণি</th>';
+   cols.forEach(c=>{h+=c.p?'<th>'+ORD[c.p-1]+'<span class="tm">'+c.t+' ('+bn(c.m)+' মি.)</span></th>':'<th>'+esc(c.l)+'<span class="tm">'+c.t+'</span></th>';});
+   h+='</tr></thead><tbody>';
+   ds.forEach((d,i)=>{h+=weekRows(d,secs,cols,an,wt,i===0,ds.length*secs.length);});
+   h+='</tbody></table>';
+   pages.push(pageHead('সাপ্তাহিক ক্লাস রুটিন, '+S.year,shiftLabel()+(lab?' — '+lab:'')+(per<5?' — পেজ '+bn(pages.length+1):''))+h);}
+ }
+ return pages;}
+
+function teacherWeek(t){
+ const dbl=S.shift==='double',secs=sections(),pt=preTeachers(),hasPre=Object.values(pt).includes(t),n=preN(t);
+ const lab=[];if(!dbl){const np=6;for(let p=1;p<=np;p++)lab.push({k:'S|'+p,l:ORD[p-1]});if(secs.some(x=>x.cls>=3))lab.push({k:'S|7',l:ORD[6]});}
+ else{if(secs.some(x=>x.cls<=2)||preSections().length)for(let p=1;p<=4;p++)lab.push({k:'M|'+p,l:'১ম পালা '+ORD[p-1]});if(secs.some(x=>x.cls>=3))for(let p=1;p<=5;p++)lab.push({k:'A|'+p,l:'২য় পালা '+ORD[p-1]});}
+ const days=[];let cls=0,free=0,oth=0;
+ for(let d=0;d<5;d++){const cells=[];
+  for(const L of lab){const [g,ps]=L.k.split('|'),p=+ps;let c=null;
+   if(g==='S'&&p===7){if(S.p7&&S.p7[d]===t)c={ty:'act',tx:'কার্যক্রম তত্ত্বাবধান'};else if(d===4)c={ty:'act',tx:'স্টাফ মিটিং'};else c={ty:'free',tx:'বিরতি'};}
+   else{const mine=secs.filter(x=>(g==='S'||(g==='M'?x.cls<=2:x.cls>=3))&&p<=periodsOf(x)&&tidOf(x.key,d,p)===t);
+    if(mine.length)c={ty:'cls',tx:mine.map(x=>'<b>'+bn(x.cls)+blc('c'+x.cls,x.b)+'</b> '+esc(gridOf(x)[d][p-1])).join('<br>')};
+    else{const ph=[];if(g==='S'||g==='M')for(const ps of preSections()){const nn=preNn(ps.k),own=pt[ps.key];if(p<=PREP&&((p<=nn&&own===t)||(p>nn&&tidOf(ps.key,d,p)===t)))ph.push('<b>প্রাক-'+(ps.k==='pre5'?'৫+':'৪+')+blc(ps.k,ps.b)+'</b> প্রাক-প্রাথমিক');}
+     if(ph.length)c={ty:'cls',tx:ph.join('<br>')};}
+    if(!c&&hasPre&&(g==='S'||g==='M')&&!S.preFree)c={ty:'pre',tx:'প্রাক-প্রাথমিকে'};
+    if(!c)c={ty:'free',tx:'বিরতি'};}
+   if(c.ty==='cls')cls++;else if(c.ty==='free')free++;else oth++;cells.push(Object.assign({lab:L.l},c));}
+  days.push(cells);}
+ return{lab,days,cls,free,oth,tot:lab.length*5};}
+function summaryPages(){
+ const T=+S.tc||8,W=[];for(let t=0;t<T;t++)W.push(teacherWeek(t));
+ const pages=[];
+ let h=pageHead('শিক্ষকদের সাপ্তাহিক ক্লাস ও বিরতির হিসাব, '+S.year,shiftLabel()+' — সারসংক্ষেপ')+'<table class="rt"><thead><tr><th>শিক্ষক</th>'+DAYS.map(d=>'<th>'+d+'<span class="tm">ক্লাস / বিরতি</span></th>').join('')+'<th>মোট ক্লাস</th><th>অন্য কাজ<span class="tm">৭ম পি. তত্ত্বাবধান/মিটিং</span></th><th>মোট বিরতি</th><th>মোট পিরিয়ড</th></tr></thead><tbody>';
+ W.forEach((w,t)=>{h+='<tr><td class="dy">'+esc(tname(t))+'</td>';w.days.forEach(c=>{const k=c.filter(x=>x.ty==='cls').length,fr=c.filter(x=>x.ty==='free');h+='<td>'+bn(k)+' / '+bn(fr.length)+(fr.length?'<span class="tm">('+fr.map(x=>x.lab.replace(' পালা','')).join(', ')+')</span>':'')+'</td>';});h+='<td><b>'+bn(w.cls)+'</b></td><td>'+bn(w.oth)+'</td><td><b>'+bn(w.free)+'</b></td><td>'+bn(w.tot)+'</td></tr>';});
+ h+='</tbody></table><div style="font-size:11px;margin-top:4px">মোট ক্লাস + অন্য কাজ + মোট বিরতি = মোট পিরিয়ড (সবার সমান)। তাই কারো ক্লাস বেশি হলে তাঁর বিরতি কম হয়; ক্লাস ১ বেশি হলে বিরতি সাধারণত ১ কমে, কিন্তু ৭ম পিরিয়ডের তত্ত্বাবধান থাকলে সেটা "অন্য কাজে" যায়। বিরতি = ওই পিরিয়ডে শিক্ষকের কোনো ক্লাস নেই। প্রাক-প্রাথমিকের ক্লাসও (৩ পিরিয়ড ধরে) ক্লাস হিসেবে গোনা হয়েছে।</div>';
+ pages.push(h);
+ const per=3;for(let i=0;i<T;i+=per){let g='';for(let t=i;t<Math.min(T,i+per);t++){const w=W[t];
+  g+='<h4 class="rh">'+esc(tname(t))+' — মোট ক্লাস '+bn(w.cls)+' টি, অন্য কাজ '+bn(w.oth)+' টি, বিরতি '+bn(w.free)+' টি</h4><table class="rt"><thead><tr><th>বার</th>'+w.lab.map(x=>'<th>'+esc(x.l)+'</th>').join('')+'</tr></thead><tbody>'+w.days.map((cells,d)=>'<tr><td class="dy">'+DAYS[d]+'</td>'+cells.map(c=>'<td style="'+(c.ty==='free'?'background:#f1f5f9;color:#64748b':c.ty==='pre'?'background:#fef9c3':c.ty==='act'?'background:#e0f2fe':'')+'">'+c.tx+'</td>').join('')+'</tr>').join('')+'</tbody></table>';}
+  pages.push(pageHead('শিক্ষকের সাপ্তাহিক পিরিয়ড তালিকা, '+S.year,shiftLabel())+g);}
+ return pages;}
+function renderSummary(){$('#smOut').innerHTML=summaryPages().map(p=>'<div class="tw">'+p+'</div>').join('');}
+function preCtl(ps){const n=preNn(ps.k),own=preTeachers()[ps.key];if(n>=PREP)return '<div class="mut" style="margin-bottom:6px">৩ পিরিয়ডই প্রাক শিক্ষক নিচ্ছেন। অন্য শিক্ষককে দিতে ইনপুট ট্যাবে পিরিয়ড কমান।</div>';
+ let h='<div style="margin-bottom:8px;padding:8px;background:#fffbeb;border:1.5px dashed #f59e0b;border-radius:10px;font-size:14px"><b>অন্য শিক্ষক বদলান (পুরো সপ্তাহের জন্য):</b>';
+ for(let k=n+1;k<=PREP;k++){const cur=tidOf(ps.key,0,k);h+='<div style="margin-top:5px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">'+ORD[k-1]+' পিরিয়ডে: <select data-pc="'+ps.key+'|'+k+'" style="width:auto;padding:5px 8px;font-size:15px">'+Array.from({length:+S.tc||8},(_,i)=>'<option value="'+i+'"'+(i===cur?' selected':'')+'>'+esc(tname(i))+(i===own?' (প্রাক শিক্ষক)':'')+'</option>').join('')+'</select></div>';}
+ return h+'</div>';}
+function pageHead(title,sub){return '<div style="text-align:center;margin-bottom:6px"><div style="font-size:20px;font-weight:700">'+esc(S.school)+'</div><div style="font-size:15px;font-weight:700">'+esc(title)+'</div>'+(sub?'<div style="font-size:12.5px">'+sub+'</div>':'')+'</div>';}
+function preTable(sec,t){const P=PRE[sec.k];let h='<table class="rt"><thead><tr><th rowspan="1">বার</th>';P.cols.forEach(c=>h+='<th>'+esc(c[0])+'<span class="tm">'+c[1]+'</span></th>');h+='</tr></thead><tbody>';
+ P.rows.forEach((r,d)=>{h+='<tr><td class="dy">'+DAYS[d]+'</td>';let i=0;P.cols.forEach((c,ci)=>{if(ci===P.brkAt){if(d===0)h+='<td class="vt" rowspan="5">বিরাম</td>';}else{h+='<td>'+esc(r[i++])+'</td>';}});h+='</tr>';});
+ return h+'</tbody></table>';}
+function shiftLabel(){return S.shift==='double'?'দুই শিফট':'এক শিফট';}
+function render(){
+ if(!S.R)generate();
+ const an=analyse(),secs=sections(),pres=preSections(),wt=$('#cShowT').checked;
+ $('#stat').innerHTML=(an.nconf+an.busyViol===0?'<div class="ok">✓ কনফ্লিক্ট: ০ টি — কোনো শিক্ষক একই সময়ে দুই ক্লাসে নেই</div>':'<div class="bad">⚠ কনফ্লিক্ট: '+bn(an.nconf+an.busyViol)+' টি (লাল ঘর)। শিক্ষক কম থাকলে, অথবা হাতে শিক্ষক বদলানোর পর একই শিক্ষক একই সময়ে দুই জায়গায় পড়লে এমন হয় — শিক্ষক বাড়ান বা লাল ঘরে চাপ দিয়ে বদলান, কিংবা "রুটিন তৈরি" চাপুন।</div>'+(an.nrep?'<div class="bad">⚠ একই শিক্ষক একই শাখায় একই দিনে একাধিকবার পড়ছেন: '+bn(an.nrep)+' টি (লাল ঘর)। শিক্ষক কম থাকলে এমন হতে পারে।</div>':'<div class="ok">✓ কোনো শিক্ষক একই শাখায় একই দিনে একবারের বেশি নেই</div>'));
+ let h='';
+ if(!secs.length&&!pres.length)h='<div class="card">অন্তত একটি শ্রেণির শাখা সংখ্যা ১ দিন।</div>';
+ const pt=preTeachers();
+ if(S.view==='week'){weekPages(an,wt).forEach(p=>{h+='<div class="tw">'+p+'</div>';});}else if(S.view==='day'){for(let d=0;d<5;d++)h+='<div class="tw">'+dayPage(d,an,wt)+'</div>';}else{pres.forEach(s=>{h+='<div class="tw">'+pageHead(PRE[s.k].title,s.label+' — শিক্ষক: '+preWho(s)+' | '+PRE[s.k].dur)+preCtl(s)+preTable(s)+'</div>';});
+ secs.forEach(s=>{h+='<div class="tw">'+pageHead('সাপ্তাহিক ক্লাস রুটিন, '+S.year,s.label+' | '+shiftLabel()+'র জন্য ন্যাপ ছক')+classTable(s,an,wt)+'</div>';});}
+ $('#clsOut').innerHTML=h;
+ renderTeachers(an);renderCheck(an);renderSummary();
+}
+function teacherGrid(t,grp,an){
+ // grp: 'A' = এক শিফট সব / 'M' ১ম–২য় / 'D' ৩য়–৫ম
+ const dbl=S.shift==='double';const ck=!dbl?'s35':(grp==='M'?'d12':'d35');const cols=COLS[ck];
+ const secs=sections().filter(s=>!dbl||(grp==='M'?s.cls<=2:s.cls>=3));
+ let h='<table class="rt"><thead><tr><th>বার</th>';
+ cols.forEach(c=>{h+=c.p?'<th>'+ORD[c.p-1]+'<span class="tm">'+c.t+'</span></th>':'<th>'+esc(c.l)+'<span class="tm">'+c.t+'</span></th>';});
+ h+='</tr></thead><tbody>';
+ for(let d=0;d<5;d++){h+='<tr><td class="dy">'+DAYS[d]+'</td>';
+  cols.forEach(c=>{if(c.p){let cell='';
+    if(c.p===7&&!dbl){if(S.p7&&S.p7[d]===t)cell='<span class="sb">'+esc(P7S[d])+'</span>'+(d===4?'<span class="tn">স্টাফ মিটিং — সবাই</span>':'');else if(d===4)cell='<span class="tn">স্টাফ মিটিং</span>';}
+    else{const hits=[];if(!dbl||grp==='M')for(const ps of preSections()){const n=preNn(ps.k),own=preTeachers()[ps.key];if(c.p<=PREP&&((c.p<=n&&own===t)||(c.p>n&&tidOf(ps.key,d,c.p)===t)))hits.push('<span class="sb">প্রাক-'+(ps.k==='pre5'?'৫+':'৪+')+blc(ps.k,ps.b)+'</span> · প্রাক-প্রাথমিক');}for(const s of secs){if(c.p<=periodsOf(s)&&tidOf(s.key,d,c.p)===t)hits.push('<span class="sb">'+bn(s.cls)+blc('c'+s.cls,s.b)+'</span> · '+esc(gridOf(s)[d][c.p-1]));}cell=hits.join('<br>');}
+    h+='<td>'+cell+'</td>';}
+   else if(d===0)h+='<td class="vt" rowspan="5">'+esc(c.l)+'</td>';});
+  h+='</tr>';}
+ return h+'</tbody></table>';
+}
+function teacherPage(t,an){
+ let h=pageHead('শিক্ষকের সাপ্তাহিক রুটিন, '+S.year,'<b>'+esc(tname(t))+'</b> | সপ্তাহে মোট ক্লাস: '+bn(an.load[t]||0)+' টি');
+ if(S.shift==='double'){const a=sections().some(s=>s.cls<=2),b=sections().some(s=>s.cls>=3);if(a)h+='<h4 class="rh">১ম পালা (১ম–২য় শ্রেণি)</h4>'+teacherGrid(t,'M',an);if(b)h+='<h4 class="rh">২য় পালা (৩য়–৫ম শ্রেণি)</h4>'+teacherGrid(t,'D',an);}
+ else h+=teacherGrid(t,'A',an);
+ const pt=preTeachers(),ps=preSections().filter(s=>pt[s.key]===t);if(ps.length)h+='<div class="mut" style="margin-top:4px">প্রাক-প্রাথমিক দায়িত্ব: '+ps.map(s=>esc(s.label)).join(', ')+'</div>';
+ return h;}
+function renderTeachers(an){let h='';for(let t=0;t<(+S.tc||8);t++)h+='<div class="tw">'+teacherPage(t,an)+'</div>';$('#teOut').innerHTML=h;}
+function renderCheck(an){
+ const secs=sections();let rows='';
+ for(const s of secs){const cnt={};const g=gridOf(s);for(let d=0;d<5;d++)for(let p=0;p<periodsOf(s);p++){const x=g[d][p];cnt[x]=(cnt[x]||0)+1;}
+  rows+='<tr><td>'+esc(s.label)+'</td><td>'+Object.entries(cnt).map(([k,v])=>esc(k)+' '+bn(v)).join(' | ')+'</td></tr>';}
+ const ts={};for(const sec of secs){const g=gridOf(sec);for(let d=0;d<5;d++)for(let p=1;p<=periodsOf(sec);p++){const t=tidOf(sec.key,d,p);if(t==null)continue;const sb=g[d][p-1];((ts[t]=ts[t]||{})[sb]=ts[t][sb]||{})[sec.key]=(ts[t][sb][sec.key]||0)+1;}}
+ let lt='';for(let t=0;t<(+S.tc||8);t++){const o=ts[t]||{};const parts=Object.entries(o).map(([sb,m])=>({sb,n:Object.values(m).reduce((a,b)=>a+b,0),k:Object.keys(m).length})).sort((a,b)=>b.n-a.n);lt+='<tr><td>'+esc(tname(t))+'</td><td>'+bn(an.load[t]||0)+'</td><td style="font-size:12.5px">'+parts.map(x=>esc(x.sb.length>14?x.sb.slice(0,14)+'…':x.sb)+' '+bn(x.n)+' ('+bn(x.k)+' শাখা)').join(' · ')+'</td></tr>';}
+ $('#ckOut').innerHTML='<div class="card"><h3>👩‍🏫 শিক্ষকপ্রতি সাপ্তাহিক ক্লাস</h3><table class="ck"><tr><th>শিক্ষক</th><th>ক্লাস</th><th>কোন বিষয় কতটি</th></tr>'+lt+'</table></div><div class="card"><h3>📚 শ্রেণিভিত্তিক সাপ্তাহিক বিষয়সংখ্যা (ন্যাপ ছক অনুযায়ী)</h3><table class="ck"><tr><th>শ্রেণি</th><th>বিষয় ও সংখ্যা</th></tr>'+rows+'</table></div><div class="card mut">কনফ্লিক্ট: '+bn(an.nconf+an.busyViol)+' টি। প্রতিটি শাখার বিষয়-ক্রম ন্যাপের ২০২৭ ছক থেকে হুবহু নেওয়া।</div>';
+}
+
+/* ====== ইনপুট ====== */
+const CL=[['pre5','প্রাক-প্রাথমিক (৫+)'],['pre4','প্রাক-প্রাথমিক (৪+)'],['c1','১ম শ্রেণি'],['c2','২য় শ্রেণি'],['c3','৩য় শ্রেণি'],['c4','৪র্থ শ্রেণি'],['c5','৫ম শ্রেণি']];
+function preHintUp(){const f=n=>n>=3?'৩ পিরিয়ডই প্রাক শিক্ষক':(n===1?'১ম পিরিয়ড প্রাক শিক্ষক, ২য়–৩য় পিরিয়ড অন্য শিক্ষক':'১ম–২য় পিরিয়ড প্রাক শিক্ষক, ৩য় পিরিয়ড অন্য শিক্ষক');const e=$('#preHint');if(e)e.innerHTML='৫+: '+f(preNn('pre5'))+'<br>৪+: '+f(preNn('pre4'));}
+function renderInputs(){
+ $('#iSchool').value=S.school;$('#iYear').value=S.year;$('#iShift').value=S.shift;$('#iTc').value=S.tc;$('#iHm').value=String(S.hm);$('#iPreFree').checked=!!S.preFree;$('#iPn5').value=String(S.preN.pre5);$('#iPn4').value=String(S.preN.pre4);preHintUp();$('#cShowT').checked=S.showT!==false;$('#cView').value=S.view||'cls';$$('.paperSel').forEach(y=>y.value=S.paper||'a4');$$('.orientSel').forEach(y=>y.value=S.orient||'land');
+ $('#iBr').innerHTML=CL.map(([k,l])=>'<div><label class="fl">'+l+'</label><select data-br="'+k+'">'+[0,1,2,3].map(n=>'<option value="'+n+'"'+(+S.br[k]===n?' selected':'')+'>'+bn(n)+'</option>').join('')+'</select></div>').join('');
+ let h='';for(let i=0;i<(+S.tc||8);i++)h+='<div><label class="fl">'+(i===0?'প্রধান শিক্ষক':'শিক্ষক '+bn(i))+'</label><input type="text" data-nm="'+i+'" value="'+esc(S.names[i]||'')+'" placeholder="'+esc(tname(i))+'"></div>';
+ $('#iNames').innerHTML='<div class="g2">'+h+'</div>';
+}
+function restruct(){generate();save();render();}
+$('#iSchool').oninput=e=>{S.school=e.target.value;save();render();};
+$('#iYear').oninput=e=>{S.year=e.target.value;save();render();};
+$('#iShift').onchange=e=>{S.shift=e.target.value;restruct();};
+$('#iTc').onchange=e=>{S.tc=Math.max(3,Math.min(20,+e.target.value||8));renderInputs();restruct();};
+$('#iHm').onchange=e=>{S.hm=+e.target.value;restruct();};
+$('#iPn5').onchange=e=>{S.preN.pre5=+e.target.value;preHintUp();restruct();};$('#iPn4').onchange=e=>{S.preN.pre4=+e.target.value;preHintUp();restruct();};
+$('#iPreFree').onchange=e=>{S.preFree=e.target.checked;restruct();};
+$('#iBr').addEventListener('change',e=>{const k=e.target.dataset.br;if(!k)return;S.br[k]=+e.target.value;restruct();});
+$('#iNames').addEventListener('input',e=>{const i=e.target.dataset.nm;if(i==null)return;S.names[i]=e.target.value;save();render();});
+$('#bGen').onclick=()=>{restruct();toast('নতুন করে শিক্ষক বণ্টন হয়েছে');};
+$$('.orientSel').forEach(x=>x.onchange=e=>{S.orient=e.target.value;save();$$('.orientSel').forEach(y=>y.value=S.orient);});
+$$('.paperSel').forEach(x=>x.onchange=e=>{S.paper=e.target.value;save();$$('.paperSel').forEach(y=>y.value=S.paper);});
+$('#cView').onchange=e=>{S.view=e.target.value;save();render();};
+$('#cShowT').onchange=e=>{S.showT=e.target.checked;save();render();};
+function setTab(t){document.body.className='t-'+t;$$('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));window.scrollTo(0,0);}
+$$('nav button').forEach(b=>b.onclick=()=>setTab(b.dataset.t));
+// ঘর-সম্পাদনা
+let mk=null;
+$('#clsOut').addEventListener('click',e=>{const td=e.target.closest('td[data-k]');if(!td)return;mk=td.dataset.k;const [sk,d,p]=mk.split('|');const sec=sections().find(s=>s.key===sk);const sub=gridOf(sec)[+d][+p-1];
+ $('#mT').textContent=sec.label+' · '+DAYS[+d]+' · '+ORD[+p-1]+' পিরিয়ড · '+sub;
+ $('#mSel').innerHTML=Array.from({length:+S.tc||8},(_,i)=>'<option value="'+i+'"'+(i===tidOf(sk,+d,+p)?' selected':'')+'>'+esc(tname(i))+'</option>').join('');$('#mod').classList.add('on');});
+$('#clsOut').addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.pc;if(!k)return;const [key,p]=k.split('|');for(let d=0;d<5;d++)S.ov[key+'|'+d+'|'+p]=+e.target.value;save();render();});
+$('#mC').onclick=()=>$('#mod').classList.remove('on');
+$('#mY').onclick=()=>{const [sk,d,p]=mk.split('|'),t=+$('#mSel').value,sec=sections().find(s=>s.key===sk),sub=gridOf(sec)[+d][+p-1];
+ if($('#mScope').value==='subj'){for(let dd=0;dd<5;dd++)for(let pp=1;pp<=periodsOf(sec);pp++)if(gridOf(sec)[dd][pp-1]===sub)S.ov[sk+'|'+dd+'|'+pp]=t;}else S.ov[mk]=t;
+ $('#mod').classList.remove('on');save();render();};
+
+/* ====== প্রিন্ট ও PDF ====== */
+const CSS=`*{box-sizing:border-box}body{font-family:"Noto Sans Bengali","Hind Siliguri","Kalpurush","Nirmala UI",sans-serif;color:#000;margin:0}
+.pp{width:PPW;padding:0;page-break-after:always}.pp:last-child{page-break-after:auto}
+table.rt{border-collapse:collapse;width:100%;font-size:12.5px}table.rt th,table.rt td{border:1px solid #000;padding:4px 5px;text-align:center;vertical-align:middle}
+table.rt th{background:#e5e7eb;font-weight:700}.rt td.dy{background:#f1f5f9;font-weight:700;white-space:nowrap}.rt td.vt2{background:#f1f5f9;font-size:11px}.rt .vt{writing-mode:vertical-rl;background:#f1f5f9;font-weight:700}.rt td.dy{background:#f1f5f9;font-weight:700;white-space:nowrap}
+.rt .tn{display:block;font-size:10.5px;font-weight:600}.rt .sb{font-weight:600}.rt .tm{display:block;font-size:10px;font-weight:400}
+h4.rh{margin:6px 0 3px;font-size:13px}.wk{font-size:9px!important;line-height:1.15!important}.wk th,.wk td{padding:1px 2px!important;line-height:1.15!important}.wk .tn{display:block;font-size:8.5px!important}.wk .tm{font-size:8px!important}.rt td.cf{background:#fff}`;
+function printPages(kind){
+ const an=analyse(),wt=$('#cShowT').checked,pages=[];
+ if(kind==='sm')return summaryPages();
+ if(kind==='cls'&&S.view==='week'){weekPages(an,wt).forEach(p=>pages.push(p));}
+ else if(kind==='cls'&&S.view==='day'){for(let d=0;d<5;d++)pages.push(dayPage(d,an,wt));}
+ else if(kind==='cls'){const pt=preTeachers();preSections().forEach(s=>pages.push(pageHead(PRE[s.k].title,s.label+' — শিক্ষক: '+preWho(s)+' | '+PRE[s.k].dur)+preTable(s)));
+  sections().forEach(s=>pages.push(pageHead('সাপ্তাহিক ক্লাস রুটিন, '+S.year,s.label+' | '+shiftLabel()+'র জন্য ন্যাপ ছক')+classTable(s,an,wt)));}
+ else for(let t=0;t<(+S.tc||8);t++)pages.push(teacherPage(t,an));
+ return pages;}
+const PAPERS={a4:{land:{css:'A4 landscape',pw:841.89,ph:595.28,W:1123,H:794,wmm:281},port:{css:'A4 portrait',pw:595.28,ph:841.89,W:794,H:1123,wmm:194},nm:'A4'},legal:{land:{css:'legal landscape',pw:1008,ph:612,W:1344,H:816,wmm:340},port:{css:'legal portrait',pw:612,ph:1008,W:816,H:1344,wmm:200},nm:'Legal'}};
+function PP(){const p=PAPERS[S.paper]||PAPERS.a4,o=S.orient==='port'?'port':'land';return Object.assign({nm:p.nm+(o==='port'?'-Portrait':'-Landscape'),portrait:o==='port'},p[o]);}
+async function packed(kind){const pages=printPages(kind),P=PP();if(!pages.length)return pages;
+ const css=CSS.replace('PPW','auto');const fr=document.createElement('iframe');fr.style.cssText='position:fixed;left:-9999px;top:0;width:'+(P.W-60)+'px;height:800px;border:0';document.body.appendChild(fr);
+ await new Promise(r=>{fr.onload=r;fr.srcdoc='<!doctype html><html><head><meta charset="utf-8"><style>'+css+'</style></head><body style="margin:0;width:'+(P.W-60)+'px">'+pages.map(p=>'<div class="m" style="overflow:auto">'+p+'</div>').join('')+'</body></html>';});
+ await new Promise(r=>setTimeout(r,450));
+ let hs=[];try{hs=[...fr.contentDocument.querySelectorAll('.m')].map(x=>x.scrollHeight);}catch(e){}fr.remove();
+ if(hs.length!==pages.length)return pages;
+ const lim=(P.H-60)*0.92,gap=14,out=[];let cur=[],h=0;
+ const flush=()=>{if(!cur.length)return;const inner=cur.join('<div style="height:'+gap+'px"></div>');if(h>lim){const sc=Math.max(0.55,lim/h);out.push('<div style="width:'+(100/sc).toFixed(3)+'%;transform:scale('+sc.toFixed(4)+');transform-origin:0 0;height:'+Math.ceil(h*sc)+'px">'+inner+'</div>');}else out.push(inner);cur=[];h=0;};
+ pages.forEach((pg,i)=>{const hi=hs[i];if(P.portrait){if(cur.length&&h+gap+hi>lim)flush();h+=(cur.length?gap:0)+hi;cur.push(pg);}else{flush();h=hi;cur.push(pg);flush();}});
+ flush();return out;}
+function docHTML(pages){return '<!doctype html><html lang="bn"><head><meta charset="utf-8"><title>রুটিন</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet"><style>@page{size:'+PP().css+';margin:8mm}'+CSS.replace('PPW',PP().wmm+'mm')+'</style></head><body>'+pages.map(p=>'<div class="pp">'+p+'</div>').join('')+'</body></html>';}
+async function doPrint(kind){const pages=await packed(kind);if(!pages.length){toast('প্রিন্ট করার মতো কিছু নেই');return;}
+ const doc=docHTML(pages);const old=$('#prF');if(old)old.remove();const f=document.createElement('iframe');f.id='prF';f.style.cssText='position:fixed;right:0;bottom:0;width:0;height:0;border:0;visibility:hidden';let done=false;
+ const fb=()=>{if(done)return;done=true;try{const w=window.open(URL.createObjectURL(new Blob([doc],{type:'text/html'})),'_blank');if(!w)throw 0;toast('নতুন ট্যাব খুলেছে — সেখানে Print চাপুন');}catch(_){$('#printRoot').innerHTML='<style>@page{size:'+PP().css+';margin:8mm}'+CSS.replace('PPW',PP().wmm+'mm')+'</style>'+pages.map(p=>'<div class="pp">'+p+'</div>').join('');setTimeout(()=>{try{window.print();}catch(e){toast('এই ব্রাউজারে প্রিন্ট চলছে না — Chrome-এ খুলুন');}},80);}};
+ f.onload=()=>{if(done)return;setTimeout(()=>{try{f.contentWindow.focus();f.contentWindow.print();done=true;}catch(e){fb();}},700);};
+ document.body.appendChild(f);f.srcdoc=doc;setTimeout(()=>{if(!done)fb();},4000);}
+const fcache={};async function fontEmbed(){if(fcache.v!==undefined)return fcache.v;try{let css=await(await fetch('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap')).text();const urls=[...new Set([...css.matchAll(/url\((https:[^)]+)\)/g)].map(m=>m[1]))];for(const u of urls){const b=await(await fetch(u)).blob();const d=await new Promise(r=>{const x=new FileReader();x.onload=()=>r(x.result);x.readAsDataURL(b);});css=css.split(u).join(d);}return fcache.v=css;}catch(e){return fcache.v='';}}
+function pageJpeg(W,H,inner,css,wait){return new Promise((res,rej)=>{const wrap=document.createElement('div');wrap.setAttribute('xmlns','http://www.w3.org/1999/xhtml');wrap.setAttribute('style','width:'+W+'px;height:'+H+'px;background:#fff;overflow:hidden;position:relative');const st=document.createElement('style');st.textContent=css;wrap.appendChild(st);const bx=document.createElement('div');bx.innerHTML=inner;while(bx.firstChild)wrap.appendChild(bx.firstChild);
+ const xml=new XMLSerializer().serializeToString(wrap);const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'"><foreignObject x="0" y="0" width="'+W+'" height="'+H+'">'+xml+'</foreignObject></svg>';const img=new Image();
+ img.onload=()=>setTimeout(()=>{try{const k=2,c=document.createElement('canvas');c.width=W*k;c.height=H*k;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);const d=c.toDataURL('image/jpeg',0.93).split(',')[1],b=atob(d),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);res({u,w:c.width,h:c.height});}catch(e){rej(e);}},wait?250:0);img.onerror=()=>rej(new Error('img'));img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);});}
+function buildPdf(imgs,pw,ph){const enc=new TextEncoder(),parts=[];let len=0;const offs=[];const push=x=>{const u=typeof x==='string'?enc.encode(x):x;parts.push(u);len+=u.length;};const obj=(n,fn)=>{offs[n]=len;push(n+' 0 obj\n');fn();push('\nendobj\n');};const n=imgs.length;push('%PDF-1.4\n');obj(1,()=>push('<< /Type /Catalog /Pages 2 0 R >>'));obj(2,()=>push('<< /Type /Pages /Count '+n+' /Kids ['+imgs.map((_,i)=>(3+i*3)+' 0 R').join(' ')+'] >>'));
+ imgs.forEach((im,i)=>{const a=3+i*3,c=a+1,x=a+2;obj(a,()=>push('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+pw+' '+ph+'] /Resources << /XObject << /Im0 '+x+' 0 R >> >> /Contents '+c+' 0 R >>'));const cs='q '+pw+' 0 0 '+ph+' 0 0 cm /Im0 Do Q';obj(c,()=>push('<< /Length '+cs.length+' >>\nstream\n'+cs+'\nendstream'));obj(x,()=>{push('<< /Type /XObject /Subtype /Image /Width '+im.w+' /Height '+im.h+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+im.u.length+' >>\nstream\n');push(im.u);push('\nendstream');});});
+ const total=3+n*3,xr=len;push('xref\n0 '+total+'\n0000000000 65535 f \n');for(let i=1;i<total;i++)push(String(offs[i]).padStart(10,'0')+' 00000 n \n');push('trailer\n<< /Size '+total+' /Root 1 0 R >>\nstartxref\n'+xr+'\n%%EOF');const out=new Uint8Array(len);let p=0;for(const u of parts){out.set(u,p);p+=u.length;}return out;}
+const IAB=/FBAN|FBAV|FB_IAB|FBIOS|FBSS|Instagram|Messenger|WhatsApp|Snapchat|\bLine\/|; wv\)|Telegram|MicroMessenger|GSA\//i.test(navigator.userAgent);
+function iabInit0(){if(!IAB)return;const el=$('#iab'),u=iabURL(),web=/^https?:/.test(u),an=/Android/i.test(navigator.userAgent);el.hidden=false;el.innerHTML='⚠ <b>আপনি Facebook/WhatsApp-এর ভেতরের ব্রাউজারে আছেন।</b> এখানে PDF ডাউনলোড হয় না। <b>Chrome-এ খুলুন</b>।'+(web&&an?' <a class="btn" style="display:inline-block;margin-top:4px;text-decoration:none" href="intent://'+u.replace(/^https?:\/\//,'')+'#Intent;scheme='+u.split(':')[0]+';package=com.android.chrome;end">🌐 Chrome-এ খুলুন</a>':'')+(web?' <button class="btn ol sm" id="iabC">🔗 লিংক কপি</button>':'<div style="margin-top:4px;font-size:13.5px">ফাইলটি ডাউনলোড করে Chrome দিয়ে খুলুন।</div>');const c=$('#iabC');if(c)c.onclick=()=>{try{navigator.clipboard.writeText(u).then(()=>toast('লিংক কপি হয়েছে'));}catch(e){prompt('লিংক',u);}};}
+function iabURL(){let u='';try{u=window.top.location.href}catch(e){}if(!/^https?:/.test(u)){try{u=parent.location.href}catch(e){}}if(!/^https?:/.test(u))u=location.href;if(!/^https?:/.test(u)&&/^https?:/.test(document.referrer))u=document.referrer;return u.split('#')[0];}
+function iabInit(){iabInit0();if(!IAB)return;const el=document.getElementById('iabBanner')||document.getElementById('iab');if(!el)return;
+ const u=iabURL();
+ if(/claudeusercontent|claude\.ai/i.test(u)||/claudeusercontent|claude\.ai/i.test(location.href)){el.hidden=false;el.innerHTML='⚠ <b>আপনি Claude অ্যাপের প্রিভিউতে আছেন।</b> এখানে PDF ডাউনলোড/প্রিন্ট ঠিকমতো হয় না।<div style="margin-top:6px;line-height:1.7"><b>এভাবে করুন:</b><br>১) ওপরে ডানে <b>⋮</b> চেপে <b>Download</b> চাপুন (ফাইল ফোনে সেভ হবে)।<br>২) ফোনের <b>Files / ফাইল ম্যানেজার → Downloads</b> থেকে ফাইলটিতে চাপুন।<br>৩) <b>Chrome</b> বেছে নিয়ে খুলুন — তখন PDF ও প্রিন্ট ঠিকমতো চলবে।</div>';return;}
+if(!/^https?:/.test(u)){return;}
+ const android=/Android/i.test(navigator.userAgent),ios=/iPhone|iPad|iPod/i.test(navigator.userAgent),proto=u.split(':')[0],rest=u.replace(/^https?:\/\//,'');
+ el.querySelectorAll('a[href^="intent://"],#iabCopy,#iabC').forEach(x=>x.remove());
+ let h='<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center">';
+ if(android)h+='<a href="intent://'+rest+'#Intent;scheme='+proto+';package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(u)+';end" style="display:inline-block;background:#1d4ed8;color:#fff;text-decoration:none;padding:9px 16px;border-radius:10px;font-weight:700">🌐 সরাসরি Chrome-এ খুলুন</a>';
+ else if(ios)h+='<a href="'+(proto==='https'?'googlechromes://':'googlechrome://')+rest+'" style="display:inline-block;background:#1d4ed8;color:#fff;text-decoration:none;padding:9px 16px;border-radius:10px;font-weight:700">🌐 সরাসরি Chrome-এ খুলুন</a>';
+ else h+='<a href="'+esc2(u)+'" target="_blank" rel="noopener" style="display:inline-block;background:#1d4ed8;color:#fff;text-decoration:none;padding:9px 16px;border-radius:10px;font-weight:700">🌐 ব্রাউজারে খুলুন</a>';
+ h+='</div><div style="margin-top:6px;font-size:13px">কপি না হলে নিচের লিংকে চেপে ধরে সব সিলেক্ট করে কপি করুন:</div><input readonly id="iabU" value="'+esc2(u)+'" style="width:100%;margin-top:4px;padding:8px;border:1.5px solid #f59e0b;border-radius:8px;font-size:14px;background:#fff">';
+ el.insertAdjacentHTML('beforeend',h);const i=document.getElementById('iabU');if(i)i.onfocus=i.onclick=()=>{i.select();try{i.setSelectionRange(0,9999)}catch(e){}};
+ (function(){const a=el.querySelector('a[href^="intent://"],a[href^="googlechrome"]');
+  const g='<div id="iabG" style="display:none;margin-top:8px;background:#fff;border:1.5px solid #dc2626;border-radius:10px;padding:8px 10px;font-size:14px;line-height:1.6;color:#7f1d1d"><b>Facebook বাটনটি আটকে দিয়েছে।</b> এভাবে করুন: ওপরে ডানে <b>⋮</b> (তিন ফোঁটা) চাপুন → <b>"Open in external browser"</b> বা <b>"ব্রাউজারে খুলুন"</b> চাপুন।<br>অথবা নিচের <b>"শেয়ার"</b> চেপে Chrome বেছে নিন।</div>'
+   +(navigator.share?'<button id="iabSh" style="margin-top:8px;background:#fff;color:#1e3a8a;border:1.5px solid #1d4ed8;border-radius:10px;padding:8px 14px;font-weight:700">📤 শেয়ার (Chrome বেছে নিন)</button>':'');
+  el.insertAdjacentHTML('beforeend',g);
+  const sh=document.getElementById('iabSh');if(sh)sh.onclick=()=>{navigator.share({title:document.title,url:u}).catch(()=>{});};
+  if(a){a.addEventListener('click',function(ev){ev.preventDefault();const h=a.getAttribute('href');let left=false;const onv=()=>{left=true};document.addEventListener('visibilitychange',onv,{once:true});
+   try{window.location.href=h;}catch(e){}
+   setTimeout(()=>{if(!left||!document.hidden){const x=document.getElementById('iabG');if(x)x.style.display='block';}},1300);});}
+ })();}
+function esc2(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+function saveBlob(bytes,name){const blob=new Blob([bytes],{type:'application/pdf'}),url=URL.createObjectURL(blob);if(IAB){const f=typeof File==='function'?new File([blob],name,{type:'application/pdf'}):null;if(f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:name}).catch(()=>{});return;}try{const w=window.open(url,'_blank');if(w)return;}catch(e){}toast('এই অ্যাপে ডাউনলোড হয় না — Chrome-এ খুলুন');return;}const a=document.createElement('a');a.href=url;a.download=name;a.style.display='none';document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),1000);setTimeout(()=>URL.revokeObjectURL(url),60000);}
+async function doPdf(kind){const pages=await packed(kind);if(!pages.length){toast('PDF করার মতো কিছু নেই');return;}toast('পিডিএফ তৈরি হচ্ছে…');
+ try{const W=PP().W,H=PP().H,fcss=await fontEmbed(),imgs=[];for(const p of pages){imgs.push(await pageJpeg(W,H,'<div class="pp" style="position:absolute;left:30px;top:30px;width:'+(W-60)+'px">'+p+'</div>',(fcss||'')+CSS.replace('.pp{width:PPW;','.pp{'),!!fcss));}
+  saveBlob(buildPdf(imgs,PP().pw,PP().ph),({cls:'Class-Routine-',te:'Teacher-Routine-',sm:'Teacher-Summary-'}[kind])+PP().nm+'-2027.pdf');toast('পিডিএফ ডাউনলোড শুরু হয়েছে');}catch(e){toast('PDF হয়নি — প্রিন্ট বাটন ব্যবহার করুন');}}
+$('#bPrint3').onclick=()=>doPrint('sm');$('#bPdf3').onclick=()=>doPdf('sm');
+$('#bPrint').onclick=()=>doPrint('cls');$('#bPdf').onclick=()=>doPdf('cls');$('#bPrint2').onclick=()=>doPrint('te');$('#bPdf2').onclick=()=>doPdf('te');
+
+/* ====== পরিচয় ====== */
+const CR={n:'হাসান মাহমুদ',d:'সহকারী শিক্ষক',s:'দক্ষিণ চাঁদখালী সরকারি প্রাথমিক বিদ্যালয়, সদর, লক্ষ্মীপুর',f:'https://www.facebook.com/mahmudbdlp'};
+function credit(){const t='<img class="cph" alt="" src="data:image/jpeg;base64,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"><span style="flex:1 1 200px;min-width:0;text-align:center">এই ফাইলটি তৈরি করেছেন: <b>'+CR.n+'</b>, '+CR.d+', '+CR.s+'। <a href="'+CR.f+'" target="_blank" rel="noopener">Facebook: mahmudbdlp</a></span>';const c=$('#cred'),f=$('#credf');if(c&&c.innerHTML!==t)c.innerHTML=t;if(f&&f.innerHTML!==t)f.innerHTML=t;}
+credit();new MutationObserver(credit).observe(document.body,{childList:true,subtree:true,characterData:true});
+
+load();renderInputs();iabInit();try{if(window.top===window.self)$('#homeLnk').style.display='block';}catch(e){}render();setTab('in');
+window.__nape={packed,PP,docHTML,get S(){return S},sections,preSections,gridOf,periodsOf,analyse,generate,solveOnce,render,G12,G35S,G35D,PRE,restruct,tidOf,slotOf,printPages};
+</script>
+</body>
+</html>
